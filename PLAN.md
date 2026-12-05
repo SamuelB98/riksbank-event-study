@@ -151,9 +151,9 @@ When Claude offers to edit a file, the VS Code extension shows the change as a d
 - "Read my regression output and ask me what I think β means before you tell me."
 - "I'm about to commit. What should my commit message say, and is anything in the diff I shouldn't commit?"
 
-### A CLAUDE.md to start with
 
-Create this file at the repo root. Claude Code reads it automatically every session, so you don't have to repeat yourself.
+### CLAUDE.md
+See CLAUDE.md in the repo root. It takes precedence over this plan.
 
 ```markdown
 # Riksbank event study
