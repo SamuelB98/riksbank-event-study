@@ -1,0 +1,7 @@
+pandas
+requests
+yfinance
+statsmodels
+matplotlib
+pytest
+ipykernel
