@@ -1,5 +1,5 @@
-"""Check that the SWEA series IDs listed in PLAN.md exist in 
-the Riksbank API"""
+"""Check that the SWEA series IDs in PLAN.md exist and 
+cover sample"""
 import requests
 
 BASE_URL = "https://api.riksbank.se/swea/v1"
@@ -11,20 +11,30 @@ WANTED_IDS = [
     "SEDP3MSTIBORDELAYC", "SEKEURPMI", "SEKUSDPMI",
 ]
 
+SAMPLE_START = "2015-01-01"
+
 
 def main():
-    """Print whether each ID in WANTED_IDS exists in the
-    SWEA API."""
-
-    response = requests.get(f'{BASE_URL}/Series', timeout=30)
+    """Print each wanted series date range, closed status
+    and an OK/CHECK flag"""
+    response = requests.get(f"{BASE_URL}/Series", timeout=30)
     response.raise_for_status()
     data = response.json()
 
-    available_ids = {series["seriesId"] for series in data}
+    series_by_id = {series["seriesId"]: series for series in data}
 
     for series_id in WANTED_IDS:
-        status = "found" if series_id in available_ids else "MISSING"
-        print(f"{series_id:<20} {status}")
+        if series_id not in series_by_id:
+            print(f"{series_id:<20} MISSING")
+            continue
+        info = series_by_id[series_id]
+        start = info["observationMinDate"]
+        end = info["observationMaxDate"]
+        closed = info["seriesClosed"]
+        ok = start < SAMPLE_START and not closed
+        flag = "OK" if ok else "CHECK"
+        print(
+            f"{series_id:<20} {flag:<6} {start}  {end}  closed={closed}")
 
 
 if __name__ == "__main__":
