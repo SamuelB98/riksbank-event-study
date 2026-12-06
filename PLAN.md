@@ -26,7 +26,7 @@ Everything you need is free. The Riksbank's SWEA API covers rates, yields and th
 | Government bond yields | SWEA API | `SEGVB2YC`, `SEGVB5YC`, `SEGVB10YC` | Daily, one value per day. Your main outcome variables. |
 | Treasury bills (SSVX) | SWEA API | `SETB1MBENCHC`, `SETB3MBENCH`, `SETB6MBENCH` | Short rates for the surprise measure. |
 | STIBOR | SWEA API | `SEDP1MSTIBORDELAYC`, `SEDP3MSTIBORDELAYC` | Fixed at 11:00, after a 09:30 announcement, so the decision-day change captures the news. Alternative surprise measure. |
-| SEK exchange rates | SWEA API | `SEKEURPMI`, `SEKUSDPMI` (KIX: look it up in `/Series`) | Quoted as SEK per 1 unit of foreign currency. Check the units note on the FAQ: quoting changed in Nov 2023. |
+| SEK exchange rates | SWEA API | `SEKEURPMI`, `SEKUSDPMI`, `SEKKIX92`. | Quoted as SEK per 1 unit of foreign currency. Check the units note on the FAQ: quoting changed in Nov 2023. |
 | OMXS30 | Yahoo Finance via `yfinance` | `^OMX` | Free and easy, but unofficial and occasionally gappy. Fallback: the [Nasdaq index page](https://indexes.nasdaq.com/Index/Overview/OMXS30) has a history view with a download button. |
 | Decision dates | [Riksbank decision pages](https://www.riksbank.se/en-gb/monetary-policy/monetary-policy-report/) | hand-built CSV | About 6 to 8 per year, roughly 70 events from 2015 to 2026. Latest: 4 Nov 2026, rate raised 0.25 pp to 2 per cent ([press release](https://www.riksbank.se/en-gb/press-and-published/notices-and-press-releases/press-releases/2026/policy-rate-raised-to-2-per-cent/)). |
 
