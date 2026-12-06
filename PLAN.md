@@ -56,7 +56,7 @@ Before any regression: compare the standard deviation of daily changes on decisi
 
 A rate hike that everyone expected should move markets very little. You need the **unexpected** part. Two options, both from the SWEA API:
 
-- **Main:** the decision-day change in the 1-month treasury bill or 1-month STIBOR. Short rates price the expected policy rate, so their change on the day mostly reflects news. This is the daily-data version of Kuttner (2001), the classic paper here.
+- **Main:** the decision-day change in the 1-month treasury bill or 1-month STIBOR (STIBOR closed since 2020, see README). Short rates price the expected policy rate, so their change on the day mostly reflects news. This is the daily-data version of Kuttner (2001), the classic paper here.
 - **Simple benchmark:** the actual rate change (0, ±0.25, ±0.50 pp). Compare results: the surprise should explain markets much better than the raw change. That contrast is a nice result for your write-up.
 
 ### 4. Regressions
