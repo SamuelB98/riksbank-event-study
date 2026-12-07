@@ -66,7 +66,7 @@ def fetch_omx():
                          auto_adjust=False,
                          progress=False)
 
-    if prices.empy:
+    if prices.empty:
         raise RuntimeError("Yahoo returned no OMXS30 data;"
                             "nothing saved")
     prices.to_csv(path)
