@@ -1,5 +1,4 @@
-"""Check that the SWEA series IDs in PLAN.md exist and 
-cover sample"""
+"""Check that the SWEA series IDs in PLAN.md exist and cover the sample"""
 import requests
 
 BASE_URL = "https://api.riksbank.se/swea/v1"
@@ -16,7 +15,7 @@ SAMPLE_START = "2015-01-01"
 
 
 def main():
-    """Print each wanted series date range, closed status
+    """Print each wanted series' date range, closed status
     and an OK/CHECK flag"""
     response = requests.get(f"{BASE_URL}/Series", timeout=30)
     response.raise_for_status()
