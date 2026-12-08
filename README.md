@@ -106,9 +106,12 @@ The surprise is the change in the 3-month Swedish treasury bill rate (SWEA serie
 
 - **1-month T-bill (`SETB1MBENCHC`), not used.** It shows large moves that the other rates do not. On 2016-02-11 it fell 57.1 bp while the 2-year yield fell 4.1 bp, and reversed the next day. On 2015-02-12 it rose 10.8 bp while the 2-year yield fell 13.1 bp. Noise in the surprise measure would bias the estimated effect towards zero.
 - **1-month STIBOR (`SEDP1MSTIBORDELAYC`), cross-check only.** It moves in the same direction as the 2-year yield on the days mentioned above, but the series ends on 2020-07-03, so it covers only 34 of the 74 decisions.
-- **3-month T-bill (`SETB3MBENCH`), main measure.** It moves in line with the 2-year yield and STIBOR and covers 72 of 74 decisions.
+- **3-month T-bill (`SETB3MBENCH`), main measure.** It mostly moves in line with the 2-year yield and STIBOR (see "One-day spikes" below) and covers 72 of 74 decisions.
 
 **Missing values.** There is no 3-month T-bill observation on 2018-10-24 and 2021-04-27. These two decisions are dropped from the regression rather than filled in, because filling would mean inventing values that were never observed. Both were no-change decisions with very small market moves.
+
+**One-day spikes.** On two no-change decisions, 2024-02-01 and 2024-03-27, the 3-month T-bill rate jumps by 17 and 20 bp and returns to its previous level the next day (for example 3.993 -> 4.159 -> 4.007). 
+On both days the 2-year yield fell and the krona weakened, so the other markets read the decisions as dovish, not hawkish. These look like data artifacts rather than policy surprises. They are kept in the main regressions and excluded in a robustness check (`SPIKE_DATES` in `src/models.py`). It has not yet been checked whether other decision days show the same pattern.
 
 **Caveat.** A 3-month rate reflects expectations over roughly the next two policy meetings, so the measure captures news about the near-term rate path and not only about the decision itself.
 
