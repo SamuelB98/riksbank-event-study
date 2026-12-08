@@ -1,7 +1,7 @@
 import numpy as np
 import pandas as pd
 import pytest
-from events import daily_changes
+from events import daily_changes, decision_day_volatility
 
 
 @pytest.fixture
@@ -47,3 +47,12 @@ def test_change_skips_missing_day(daily):
     assert changes.loc["2024-01-04",
                        "gov_2y_bp"] == pytest.approx(5)
 
+
+def test_decision_day_volatility():
+    dates = pd.to_datetime(["2024-01-01", "2024-01-02", "2024-01-03",
+                            "2024-01-04", "2024-01-05"])
+    changes = pd.DataFrame({"gov_2y_bp": [99.0, 3.0, 1.0, -1.0, -3.0]}, index=dates)
+    decisions = pd.DataFrame({"date": pd.to_datetime(["2024-01-02", "2024-01-05"])})
+    result = decision_day_volatility(changes, decisions)
+    assert result.loc["gov_2y_bp", "decisions"] == pytest.approx(np.sqrt(18))
+    assert result.loc["gov_2y_bp", "other"] == pytest.approx(np.sqrt(2))

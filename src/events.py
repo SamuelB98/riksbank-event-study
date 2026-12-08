@@ -46,6 +46,16 @@ def event_table(changes, decisions):
         "tbill_3m_bp": "surprise_bp"})
 
 
+def decision_day_volatility(changes,
+                             decision):
+    """Return the std of daily changes on decision days
+    and on all other days"""
+    changes = changes.loc[decision["date"].min():]
+    is_decision = changes.index.isin(decision["date"])
+    return pd.DataFrame({"decisions": changes[is_decision].std(),
+                         "other": changes[~is_decision].std()})
+
+
 def save_events(events):
     """Save the event table as data/processed/events.csv"""
 
