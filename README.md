@@ -23,6 +23,6 @@ The surprise is the change in the 3-month Swedish treasury bill rate (SWEA serie
 - **1-month STIBOR (`SEDP1MSTIBORDELAYC`), cross-check only.** It moves in the same direction as the 2-year yield on the days mentioned above, but the series ends on 2020-07-03, so it covers only 34 of the 74 decisions.
 - **3-month T-bill (`SETB3MBENCH`), main measure.** It moves in line with the 2-year yield and STIBOR and covers 72 of 74 decisions.
 
-**Missing values.** There is no 3-month T-bill observation on 2018-10-24 and 2021-04-27. These two decisions are dropped from the regression rather than filled in, because filling would mean inventing values that were never observed. Both were days with very small market moves. 
+**Missing values.** There is no 3-month T-bill observation on 2018-10-24 and 2021-04-27. These two decisions are dropped from the regression rather than filled in, because filling would mean inventing values that were never observed. Both were no-change decisions with very small market moves.
 
 **Caveat.** A 3-month rate reflects expectations over roughly the next two policy meetings, so the measure captures news about the near-term rate path and not only about the decision itself.

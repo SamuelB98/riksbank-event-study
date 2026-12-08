@@ -36,24 +36,26 @@ def daily_changes(daily):
 
 
 def event_table(changes, decisions):
-    """Return one row per deicisio with the market
+    """Return one row per deicision with the market
     moves on that day"""
 
     events = decisions.set_index(
         "date").join(changes, how="left")
 
-    return events
+    return events.rename(columns={
+        "tbill_3m_bp": "surprise_bp"})
+
+
+def save_events(events):
+    """Save the event table as data/processed/events.csv"""
+
+    events.to_csv(PROCESSED_DIR / "events.csv")
 
 
 if __name__ == "__main__":
     daily, decisions = load_inputs()
     events = event_table(daily_changes(daily), decisions)
     print(len(events), events.isna().sum().to_dict())
-
-    cols = ["tbill_1m_bp", "tbill_3m_bp",
-            "stibor_1m_bp", "gov_2y_bp"]
-    print(events.loc["2015": "2016", cols].round(1))
-    print(
-        events.loc[events["tbill_3m_bp"].isna(), cols]
-    )
-
+    print(events[["change_pp", "surprise_bp", "gov_2y_bp",
+                  "eursek_ret", "omxs30_ret"]].head())
+    save_events(events)
