@@ -11,7 +11,10 @@ def daily():
 
 
 def test_expected_columns(daily):
-    assert list(daily.columns) == ["gov_2y", "eursek", "tbill_1m", "omxs30"]
+    assert list(daily.columns) == ["gov_2y", "eursek",
+                                    "tbill_1m",
+                                     "tbill_3m",
+                                      "stibor_1m", "omxs30",]
 
 
 def test_dates_sorted_and_unique(daily):

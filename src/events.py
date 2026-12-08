@@ -5,7 +5,7 @@ import pandas as pd
 from clean import ROOT, PROCESSED_DIR
 
 
-RATE_COLUMNS = ["gov_2y", "tbill_1m"]
+RATE_COLUMNS = ["gov_2y", "tbill_1m", "tbill_3m", "stibor_1m"]
 PRICE_COLUMNS = ["eursek", "omxs30"]
 
 
@@ -42,13 +42,18 @@ def event_table(changes, decisions):
     events = decisions.set_index(
         "date").join(changes, how="left")
 
-    return events.rename(columns={"tbill_1m_bp": "surprise_bp"})
+    return events
 
 
 if __name__ == "__main__":
     daily, decisions = load_inputs()
     events = event_table(daily_changes(daily), decisions)
-    print(events[["change_pp", "surprise_bp", "gov_2y_bp", "eursek_ret", "omxs30_ret"]].head(8))
     print(len(events), events.isna().sum().to_dict())
-    print(daily.loc["2016-02-05":"2016-02-15"])
-    print(daily.loc["2015-02-06":"2015-02-16"])
+
+    cols = ["tbill_1m_bp", "tbill_3m_bp",
+            "stibor_1m_bp", "gov_2y_bp"]
+    print(events.loc["2015": "2016", cols].round(1))
+    print(
+        events.loc[events["tbill_3m_bp"].isna(), cols]
+    )
+

@@ -7,8 +7,11 @@ import pandas as pd
 ROOT = Path(__file__).parent.parent
 RAW_DIR = ROOT / "data" / "raw"
 PROCESSED_DIR = ROOT / "data" / "processed"
-SWEA_COLUMNS = {"SEGVB2YC": "gov_2y", "SEKEURPMI": "eursek", 
-                "SETB1MBENCHC": "tbill_1m"}
+SWEA_COLUMNS = {"SEGVB2YC": "gov_2y",
+                "SEKEURPMI": "eursek",
+                "SETB1MBENCHC": "tbill_1m",
+                "SETB3MBENCH": "tbill_3m",
+                "SEDP1MSTIBORDELAYC": "stibor_1m"}
 SAMPLE_END = "2026-12-04"
 
 def load_swea(series_id, column):
