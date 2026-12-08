@@ -6,6 +6,11 @@ from clean import PROCESSED_DIR
 
 OUTCOMES = ["gov_2y_bp", "eursek_ret", "omxs30_ret"]
 
+# Decisions where the 3M T-bill has a one-day spike that reverses
+# the next day (see README, "Surprise measure"). Dropped in the
+# robustness check.
+SPIKE_DATES = pd.to_datetime(["2024-02-01", "2024-03-27"])
+
 
 def load_events():
     """Return the event table from data/processed,
