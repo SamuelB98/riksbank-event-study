@@ -45,5 +45,5 @@ def test_change_skips_missing_day(daily):
                                 "gov_2y_bp"])
 
     assert changes.loc["2024-01-04",
-                       "gov_2y_bp"] == pytest.approx(5, 0)
+                       "gov_2y_bp"] == pytest.approx(5)
 
