@@ -12,6 +12,4 @@ def test_run_regression_known_line():
                              "gov_2y_bp")
     assert result.params["surprise_bp"] == pytest.approx(0.5)
     assert result.nobs == 4
-
-
     

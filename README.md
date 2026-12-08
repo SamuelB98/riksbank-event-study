@@ -1,21 +1,106 @@
 # riksbank-event-study
 Event study: how Swedish bond yields, SEK and OMXS30 react to Riksbank policy decisions
 
+## How to run
+
+Run all commands from the project root folder, in this order.
+
+**1. Set up the environment** (once)
+
+```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+```
+
+On Mac/Linux, activate with `source .venv/bin/activate` instead.
+
+**2. Download the raw data** (once; it takes about 3 minutes because of the API rate limit)
+
+```powershell
+python src/fetch.py
+```
+
+**3. Build the data and run the regressions**
+
+```powershell
+python src/clean.py
+python src/events.py
+python src/models.py
+```
+
+`clean.py` builds `data/processed/daily.csv`, `events.py` builds `data/processed/events.csv`, and `models.py` prints the results table.
+
+**4. Run the tests**
+
+```powershell
+pytest -q
+```
 
 ## Data
 
-All rate and FX series come from the Riksbank SWEA API
-(series IDs checked with `src/check_series.py`).
+| Variable | Column | Source | Series / ticker |
+| --- | --- | --- | --- |
+| 2-year government bond yield, % | `gov_2y` | Riksbank SWEA API | `SEGVB2YC` |
+| EUR/SEK, SEK per 1 EUR | `eursek` | Riksbank SWEA API | `SEKEURPMI` |
+| 3-month treasury bill rate, % (surprise measure) | `tbill_3m` | Riksbank SWEA API | `SETB3MBENCH` |
+| 1-month treasury bill rate, % (compared, not used) | `tbill_1m` | Riksbank SWEA API | `SETB1MBENCHC` |
+| 1-month STIBOR, % (cross-check) | `stibor_1m` | Riksbank SWEA API | `SEDP1MSTIBORDELAYC` |
+| OMXS30 index, daily close | `omxs30` | Yahoo Finance via `yfinance` | `^OMX` |
+
+Data are downloaded from 2014-01-01. The sample ends on 2026-12-04
+(`SAMPLE_END` in `src/clean.py`). SWEA series IDs were checked with
+`src/check_series.py`. `src/fetch.py` also downloads a few series that
+are not used yet (5- and 10-year yields, 6-month T-bill, 3-month STIBOR,
+USD/SEK, KIX), for possible extensions.
+
+**Decision dates.** `data/decisions.csv` is built by hand from the
+Riksbank's press releases. It has one row per monetary policy decision
+with the columns `date`, `old_rate`, `new_rate`, `change_pp`, `notes`
+and `source_url` (a link to the press release). It covers 74 decisions
+from 2015-02-12 to 2026-11-04.
+
+**Raw data.** `data/raw/` holds the untouched downloads and is never
+edited by hand. It is not in git: run `python src/fetch.py` to
+recreate it.
 
 ### Data notes
-- 1-month STIBOR (`SEDP1MSTIBORDELAYC`) ends on 2020-07-03 in SWEA, so it is used only as a cross-check for 2015-2020. See "Surprise measure" below.
-- KIX (krona index, trade-weighted):
-  `SEKKIX92`, base 1992-11-18 = 100. Higher = weaker krona.
+- 1-month STIBOR (`SEDP1MSTIBORDELAYC`) ends on 2020-07-03 in SWEA, so
+  it is used only as a cross-check for 2015–2020. See "Surprise measure"
+  below.
+- KIX (krona index, trade-weighted): `SEKKIX92`, base 1992-11-18 = 100.
+  Higher = weaker krona.
+
+## Units and conventions
+
+- **Event window.** From the previous day with data (t−1) to the
+  decision day (t). Decisions are announced at 09:30 Stockholm time,
+  so the change on day t contains the market reaction. "Previous day
+  with data" matters around holidays: missing days are skipped, not
+  treated as zero change.
+- **Rates.** Yields and short rates are in per cent. Changes are in
+  basis points (1 bp = 0.01 percentage points), so a move from 2.10%
+  to 2.05% is −5 bp.
+- **Prices.** EUR/SEK and OMXS30 changes are log returns in per cent:
+  100 × ln(P_t / P_{t−1}).
+- **EUR/SEK sign.** EUR/SEK is the number of kronor per 1 euro, so a
+  **rise means a weaker krona** and a fall means a stronger krona.
+- **Surprise sign.** A positive surprise means short rates rose more
+  than expected (a hawkish surprise); a negative surprise means they
+  fell (a dovish surprise).
+
+**Reading the regression coefficients (β):**
+
+| Market | Unit of β | Expected sign |
+| --- | --- | --- |
+| 2-year yield | bp per 1 bp of surprise | positive |
+| EUR/SEK | % per 1 bp of surprise | negative (krona strengthens) |
+| OMXS30 | % per 1 bp of surprise | negative |
 
 
 ## Surprise measure
 
-The surprise is the change in the 3-month Swedish treasury bill rate (SWEA series `SETB3MBENCH`) from the previous day with data (t-1) to the decision day (t) in basis points. Short-term market rates reflect what investors expect the policy rate to be over the next few months. An expected decision is already reflected in the rate the day before, so only the unexpected part of the decision moves the rate on the decision day(the daily-data version of Kuttner, 2001).
+The surprise is the change in the 3-month Swedish treasury bill rate (SWEA series `SETB3MBENCH`) from the previous day with data (t-1) to the decision day (t) in basis points. Short-term market rates reflect what investors expect the policy rate to be over the next few months. An expected decision is already reflected in the rate the day before, so only the unexpected part of the decision moves the rate on the decision day (the daily-data version of Kuttner, 2001).
 
 **Candidates compared.** Three short rates were compared against the 2-year government bond yield on decision days 2015-2016:
 
@@ -26,3 +111,4 @@ The surprise is the change in the 3-month Swedish treasury bill rate (SWEA serie
 **Missing values.** There is no 3-month T-bill observation on 2018-10-24 and 2021-04-27. These two decisions are dropped from the regression rather than filled in, because filling would mean inventing values that were never observed. Both were no-change decisions with very small market moves.
 
 **Caveat.** A 3-month rate reflects expectations over roughly the next two policy meetings, so the measure captures news about the near-term rate path and not only about the decision itself.
+
