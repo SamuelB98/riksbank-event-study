@@ -36,7 +36,7 @@ def daily_changes(daily):
 
 
 def event_table(changes, decisions):
-    """Return one row per deicision with the market
+    """Return one row per decision with the market
     moves on that day"""
 
     events = decisions.set_index(
