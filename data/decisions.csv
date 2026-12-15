@@ -1,0 +1,76 @@
+date,old_rate,new_rate,change_pp,notes,source_url
+2015-02-12,0.00,-0.10,-0.10,policy rate lowered,https://archive.riksbank.se/sv/Webbarkiv/Publicerat/Pressmeddelanden/2015/Riksbanken-sanker-reporantan-till-010-procent/index.html
+2015-03-18,-0.10,-0.25,-0.15,policy rate lowered; QE +SEK 30bn,https://archive.riksbank.se/sv/Webbarkiv/Publicerat/Pressmeddelanden/2015/Riksbanken-sanker-reporantan-till--025-procent-och-koper-statsobligationer-for-30-miljarder-kronor/index.html
+2015-04-29,-0.25,-0.25,0.00,policy rate unchanged; QE +SEK 40-50bn; rate path lowered,https://archive.riksbank.se/sv/Webbarkiv/Publicerat/Pressmeddelanden/2015/prm150429/index.html
+2015-07-02,-0.25,-0.35,-0.10,policy rate lowered; QE +SEK 45bn,https://archive.riksbank.se/sv/Webbarkiv/Publicerat/Pressmeddelanden/2015/Reporantan-sanks-till-035-procent-och-kopen-av-statsobligationer-utokas-med-45-miljarder-kronor/index.html
+2015-09-03,-0.35,-0.35,0.00,policy rate unchanged,https://archive.riksbank.se/sv/Webbarkiv/Publicerat/Pressmeddelanden/2015/Reporantan-oforandrad-pa-035-procent/index.html
+2015-10-28,-0.35,-0.35,0.00,policy rate unchanged; QE +SEK 65bn; first hike pushed back,https://archive.riksbank.se/sv/Webbarkiv/Publicerat/Pressmeddelanden/2015/prm151028/index.html
+2015-12-15,-0.35,-0.35,0.00,policy rate unchanged,https://archive.riksbank.se/sv/Webbarkiv/Publicerat/Pressmeddelanden/2015/Reporantan-oforandrad-pa-035-procent----fortsatt-hog-beredskap-att-agera/index.html
+2016-02-11,-0.35,-0.50,-0.15,policy rate lowered,https://archive.riksbank.se/sv/Webbarkiv/Publicerat/Pressmeddelanden/2016/Reporantan-sanks-till-050-procent/index.html
+2016-04-21,-0.50,-0.50,0.00,policy rate unchanged; QE +SEK 45bn,https://archive.riksbank.se/sv/Webbarkiv/Publicerat/Pressmeddelanden/2016/prm160421/index.html
+2016-07-06,-0.50,-0.50,0.00,policy rate unchanged,https://archive.riksbank.se/sv/Webbarkiv/Publicerat/Pressmeddelanden/2016/Reporantan-oforandrad-pa--05-procent--kommande-rantehojningar-fordrojs/index.html
+2016-09-07,-0.50,-0.50,0.00,policy rate unchanged,https://archive.riksbank.se/sv/Webbarkiv/Publicerat/Pressmeddelanden/2016/Reporantan-oforandrad-pa-050-procent/index.html
+2016-10-27,-0.50,-0.50,0.00,policy rate unchanged,https://archive.riksbank.se/sv/Webbarkiv/Publicerat/Pressmeddelanden/2016/prm161027/index.html
+2016-12-21,-0.50,-0.50,0.00,policy rate unchanged,https://archive.riksbank.se/sv/Webbarkiv/Publicerat/Pressmeddelanden/2016/prm161221/index.html
+2017-02-15,-0.50,-0.50,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2017/reporantan-oforandrad-pa-050-procent/
+2017-04-27,-0.50,-0.50,0.00,policy rate unchanged; QE +SEK 15bn,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2017/statsobligationskopen-utokas-med-15-mdr-reporantan-kvar-pa-050-procent-rantehojningar-senarelaggs/
+2017-07-04,-0.50,-0.50,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2017/reporantan-oforandrad-pa-050-procent-statsobligationskop-enligt-plan/
+2017-09-07,-0.50,-0.50,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2017/reporantan-oforandrad-pa-050-procent-statsobligationskop-enligt-plan2/
+2017-10-26,-0.50,-0.50,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2017/reporantan-oforandrad-pa-050-procent1/
+2017-12-20,-0.50,-0.50,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2017/reporantan-oforandrad-pa-050-procent12/
+2018-02-14,-0.50,-0.50,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2018/reporantan-oforandrad-pa-050-procent/
+2018-04-26,-0.50,-0.50,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2018/reporantan-oforandrad-pa-050-procent-hojning-vantas-forst-mot-slutet-av-aret/
+2018-07-03,-0.50,-0.50,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2018/reporantan-oforandrad-pa-050-procent2/
+2018-09-06,-0.50,-0.50,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2018/reporantan-oforandrad-pa-050-procent3/
+2018-10-24,-0.50,-0.50,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2018/reporantan-oforandrad-pa-050-procent4/
+2018-12-20,-0.50,-0.25,0.25,policy rate raised,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2018/reporantan-hojs-till-025-procent/
+2019-02-13,-0.25,-0.25,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2019/reporantan-oforandrad-pa-025-procent/
+2019-04-25,-0.25,-0.25,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2019/reporantan-oforandrad-pa-025-procent2/
+2019-07-03,-0.25,-0.25,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2019/reporantan-oforandrad-pa-025-procent3/
+2019-09-05,-0.25,-0.25,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2019/reporantan-oforandrad-pa-025-procent4/
+2019-10-24,-0.25,-0.25,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2019/reporantan-oforandrad-pa-025-procent5/
+2019-12-19,-0.25,0.00,0.25,policy rate raised,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2019/reporantan-hojs-till-noll-procent/
+2020-02-12,0.00,0.00,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2020/reporantan-oforandrad-pa-noll-procent/
+2020-04-28,0.00,0.00,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2020/penningpolitik-april-2020--riksbanken-stottar-en-ekonomi-i-kris/
+2020-07-01,0.00,0.00,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2020/ytterligare-atgarder-for-att-mildra-de--ekonomiska-konsekvenserna-av-pandemin/
+2020-09-22,0.00,0.00,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2020/riksbankens-atgardsprogram-och-laga-ranta-stodjer-aterhamtningen/
+2020-11-26,0.00,0.00,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2020/nollranta-och-utokade-vardepapperskop/
+2021-02-10,0.00,0.00,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2021/vardepapperskop-och-nollranta-ger-stod-at-aterhamtningen-och-inflationen/
+2021-04-27,0.00,0.00,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2021/penningpolitiskt-beslut---vardepapperskop-och-nollranta-ger-stod-at--aterhamtningen-och-inflationen/
+2021-07-01,0.00,0.00,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2021/penningpolitiskt-beslut--nollranta-och-vardepapperskop-for--inflation-varaktigt-nara-2-procent/
+2021-09-21,0.00,0.00,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2021/penningpolitiskt-beslut--nollranta-och-vardepapperskop-for-en-inflation-varaktigt-nara-2-procent/
+2021-11-25,0.00,0.00,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2021/penningpolitiskt-beslut-nollranta-och-oforandrat-innehav-av-vardepapper/
+2022-02-10,0.00,0.00,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2022/penningpolitiskt-beslut--nollranta-och-oforandrat-innehav--av-vardepapper/
+2022-04-28,0.00,0.25,0.25,policy rate raised,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2022/reporantan-hojs-till-025-procent/
+2022-06-30,0.25,0.75,0.5,policy rate raised,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2022/styrrantan-hojs-med-05-procentenheter-till-075-procent/
+2022-09-20,0.75,1.75,1.0,policy rate raised,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2022/styrrantan-hojs-med-1-procentenhet/
+2022-11-24,1.75,2.5,0.75,policy rate raised,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2022/styrrantan-hojs-med-075-procentenheter/
+2023-02-09,2.5,3.0,0.5,policy rate raised,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2023/riksbanken-hojer-styrrantan-med-05--procentenheter-och-paborjar-i-april-forsaljningar-av-statsobligationer/
+2023-04-26,3.0,3.5,0.5,policy rate raised,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2023/styrrantan-hojs-med-05-procentenheter-till-35-procent/
+2023-06-29,3.5,3.75,0.25,policy rate raised,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2023/riksbanken-hojer-styrrantan-med-025-procentenheter-och-okar-takten-i-forsaljningarna-av-statsobligationer/
+2023-09-21,3.75,4.00,0.25,policy rate raised,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2023/styrrantan-hojs-med-025-procentenheter-till-4-procent/
+2023-11-23,4.00,4.00,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2023/styrrantan-oforandrad-pa-4-procent/
+2024-02-01,4.00,4.00,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2024/styrrantan-oforandrad-pa-4-procent/
+2024-03-27,4.00,4.00,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2024/styrrantan-oforandrad-pa-4-procent2/
+2024-05-08,4.00,3.75,-0.25,policy rate lowered,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2024/styrrantan-sanks-med-025-procentenheter-till-375-procent/
+2024-06-27,3.75,3.75,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2024/styrrantan-oforandrad-pa-375-procent/
+2024-08-20,3.75,3.50,-0.25,policy rate lowered,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2024/styrrantan-sanks-med-025-procentenheter-till-35-procent/
+2024-09-25,3.50,3.25,-0.25,policy rate lowered,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2024/styrrantan-sanks-med-025-procentenheter-till-325-procent/
+2024-11-07,3.25,2.75,-0.50,policy rate lowered,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2024/styrrantan-sanks-med-05-procentenheter-till-275-procent/
+2024-12-19,2.75,2.50,-0.25,policy rate lowered,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2024/styrrantan-sanks-med-025-procentenheter-till-25-procent/
+2025-01-29,2.50,2.25,-0.25,policy rate lowered,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2025/styrrantan-sanks-med-025-procentenheter-till-225-procent/
+2025-03-20,2.25,2.25,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2025/styrrantan-oforandrad-pa-225-procent/
+2025-05-08,2.25,2.25,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2025/styrrantan-oforandrad-pa-225-procent2/
+2025-06-18,2.25,2.00,-0.25,policy rate lowered,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2025/styrrantan-sanks-till-2-procent/
+2025-08-20,2.00,2.00,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2025/styrrantan-oforandrad-pa-2-procent/
+2025-09-23,2.00,1.75,-0.25,policy rate lowered,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2025/styrrantan-sanks-till-175-procent/
+2025-11-05,1.75,1.75,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2025/styrrantan-oforandrad-pa-175-procent/
+2025-12-18,1.75,1.75,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2025/styrrantan-oforandrad-pa-175-procent2/
+2026-01-29,1.75,1.75,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2026/styrrantan-oforandrad-pa-175-procent/
+2026-03-19,1.75,1.75,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2026/styrrantan-oforandrad-pa-175-procent2/
+2026-05-07,1.75,1.75,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2026/styrrantan-oforandrad-pa-175-procent3/
+2026-06-17,1.75,1.75,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2026/styrrantan-oforandrad-pa-175-procent4/
+2026-08-20,1.75,1.75,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2026/styrrantan-oforandrad-pa-175-procent5/
+2026-09-24,1.75,1.75,0.00,policy rate unchanged,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2026/styrrantan-oforandrad-pa-175-procent6/
+2026-11-04,1.75,2.00,0.25,policy rate raised,https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2026/styrrantan-hojs-till-2-procent/
+
